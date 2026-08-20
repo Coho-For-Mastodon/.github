@@ -6,6 +6,7 @@ Try the app:
 
 - Web: https://coho.place
 - Android: https://play.google.com/store/apps/details?id=place.coho.app
+- Testflight (iOS, ipadOS): https://testflight.apple.com/join/6mnK3xzc
 
 <!--
 
